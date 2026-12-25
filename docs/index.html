@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Motor 2 Tak dan 4 Tak</title>
+    <style>
+        :root {
+            --primary: #0f766e;
+            --dark: #102a43;
+            --light: #f1f5f9;
+            --two-stroke: #dc2626;
+            --four-stroke: #2563eb;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: var(--dark);
+            background: linear-gradient(135deg, #e0f2fe, #f8fafc);
+        }
+
+        header {
+            text-align: center;
+            padding: 45px 20px;
+            color: white;
+            background: var(--primary);
+        }
+
+        header h1 { margin: 0 0 10px; }
+        header p { margin: 0; opacity: 0.9; }
+
+        main {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 0 20px 40px;
+        }
+
+        .section-title {
+            border-left: 6px solid;
+            padding: 8px 14px;
+            margin: 30px 0 18px;
+            background: white;
+            border-radius: 6px;
+        }
+
+        .two-title { border-color: var(--two-stroke); }
+        .four-title { border-color: var(--four-stroke); }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 18px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 14px;
+            padding: 20px;
+            box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+            border-top: 5px solid;
+        }
+
+        .card.two { border-top-color: var(--two-stroke); }
+        .card.four { border-top-color: var(--four-stroke); }
+
+        .card h3 { margin: 14px 0 8px; }
+
+        .motor-photo {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+            border-radius: 10px;
+            background: #e2e8f0;
+        }
+
+        .speed {
+            display: inline-block;
+            margin: 8px 0 12px;
+            padding: 7px 10px;
+            border-radius: 20px;
+            color: white;
+            font-weight: bold;
+        }
+
+        .two .speed { background: var(--two-stroke); }
+        .four .speed { background: var(--four-stroke); }
+
+        ul { padding-left: 20px; }
+        li { margin: 7px 0; }
+
+        .note {
+            margin-top: 35px;
+            padding: 16px;
+            border-radius: 10px;
+            background: #fff7ed;
+            border: 1px solid #fed7aa;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #64748b;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Daftar Motor 2 Tak dan 4 Tak</h1>
+        <p>Ciri-ciri, karakter mesin, dan perkiraan batas kecepatan maksimum</p>
+    </header>
+
+    <main>
+        <h2 class="section-title two-title">Motor 2 Tak</h2>
+        <div class="grid">
+            <article class="card two">
+                <h3>Yamaha RX-King 135</h3>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxXPcVBfZNfEKlwfpeqtf4IL-t5WwVHowN2lbg3ulNxPM-NigKuifbiqo&amp;s=10" alt="Yamaha RX-King 135" class="motor-photo">
+                <span class="speed">Batas kecepatan: ± 110–120 km/jam</span>
+                <ul>
+                    <li>Satunya siklus pembakaran dalam dua langkah piston.</li>
+                    <li>Tenaga lebih ringan, respons cepat, dan bunyi khas.</li>
+                    <li>Memerlukan campuran oli dan bensin pada sistem tertentu.</li>
+                    <li>Emisi gas buang lebih tinggi.</li>
+                </ul>
+            </article>
+
+            <article class="card two">
+                <h3>Suzuki RGR 150</h3>
+                <img class="motor-photo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqc2aJ9SoSfu6v9I_UC9fvnANW_Zf7nFn6dNGAyshepQ&amp;s=10" alt="Motor Suzuki RGR 150">
+                <span class="speed">Batas kecepatan: ± 130–140 km/jam</span>
+                <ul>
+                    <li>Mesin 2 tak bertenaga tinggi untuk kapasitasnya.</li>
+                    <li>Percepatan cukup cepat pada putaran menengah ke atas.</li>
+                    <li>Boros bahan bakar dibanding mesin 4 tak.</li>
+                    <li>Perawatan knalpot dan ruang bakar perlu rutin.</li>
+                </ul>
+            </article>
+
+            <article class="card two">
+                <h3>Kawasaki Ninja KRR 150</h3>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU58VNFwS7SPmQmFh7OhejkWrK4PpUvzWeliQFqW-Xyw&amp;s=10" alt="Kawasaki Ninja KRR 150" class="motor-photo">
+                <span class="speed">Batas kecepatan: ± 150–160 km/jam</span>
+                <ul>
+                    <li>Mesin 2 tak berpendingin cairan.</li>
+                    <li>Memiliki daya top speed dan akselerasi tinggi.</li>
+                    <li>Tenaga bekerja optimal di putaran mesin tinggi.</li>
+                    <li>Konsumsi oli mesin khusus perlu diperhatikan.</li>
+                </ul>
+            </article>
+        </div>
+
+        <h2 class="section-title four-title">Motor 4 Tak</h2>
+        <div class="grid">
+            <article class="card four">
+                <h3>Honda Beat 110</h3>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSxf1LKktT4fw_1t_Z7TCFNaMLeXF6fOjBt5y0OFu9gQ&amp;s=10" alt="Honda Beat 110" class="motor-photo">
+                <span class="speed">Batas kecepatan: ± 85–100 km/jam</span>
+                <ul>
+                    <li>Empat langkah piston untuk satu siklus pembakaran.</li>
+                    <li>Lebih hemat bahan bakar dan emisinya lebih rendah.</li>
+                    <li>Tenaganya halus dan cocok digunakan harian.</li>
+                    <li>Tidak memerlukan campuran oli pada bensin.</li>
+                </ul>
+            </article>
+
+            <article class="card four">
+                <h3>Yamaha Vixion 155</h3>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOXKWSxKdat4yNox4IPNZrIm9jCwN3BcB_7nrjo6PBSQ&amp;s=10" alt="Yamaha Vixion 155" class="motor-photo">
+                <span class="speed">Batas kecepatan: ± 130–145 km/jam</span>
+                <ul>
+                    <li>Mesin 4 tak berpendingin cairan.</li>
+                    <li>Torsi kuat pada putaran menengah.</li>
+                    <li>Lebih efisien dan awet untuk penggunaan panjang.</li>
+                    <li>Perawatan meliputi oli, rantai, dan penggantian busi.</li>
+                </ul>
+            </article>
+
+            <article class="card four">
+                <h3>Honda CBR250RR</h3>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVCr9YSRLXp2sz3abpqCGoHGycXDrNscXbnzuGE_t3rw&amp;s=10" alt="Honda CBR250RR" class="motor-photo">
+                <span class="speed">Batas kecepatan: ± 175–185 km/jam</span>
+                <ul>
+                    <li>Mesin sport 4 tak berpendingin cairan.</li>
+                    <li>Performa tinggi dengan tenaga pada putaran tinggi.</li>
+                    <li>Pengendalian stabil berkat posisi berkendara sport.</li>
+                    <li>Lebih hemat dan ramah lingkungan daripada 2 tak setara.</li>
+                </ul>
+            </article>
+        </div>
+
+        <div class="note">
+            <strong>Catatan:</strong> Angka kecepatan di atas merupakan perkiraan dan dapat berubah tergantung kondisi mesin, berat pengendara, jalan, cuaca, angin, serta konfigurasi sepeda motor. Kecepatan maksimum tidak boleh dijadikan acuan untuk mengemudi di jalan umum.
+        </div>
+    </main>
+
+    <footer>
+        Informasi motor — Untuk penggunaan pendidikan
+    </footer>
+</body>
+</html>
